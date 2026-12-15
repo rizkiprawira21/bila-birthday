@@ -1,0 +1,921 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Scrapbook Cinta — untuk Bila">
+<meta property="og:description" content="Sebuah scrapbook kecil: surat, foto, lagu, dan satu pertanyaan di akhir.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Scrapbook Cinta — untuk Bila">
+<meta name="twitter:description" content="Sebuah scrapbook kecil: surat, foto, lagu, dan satu pertanyaan di akhir.">
+<meta name="theme-color" content="#FFD9E5">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Bila">
+<meta name="format-detection" content="telephone=no">
+<title>Scrapbook Cinta — untuk Bila</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 88C31 73 11 56 10 35 9 20 22 10 35 13c7 2 12 7 15 13 3-6 8-11 15-13 13-3 26 7 25 22-1 21-21 38-40 53Z' fill='%23C8143C'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/shrikhand-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/gaegu-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="intro">
+
+<!-- ============ SPRITE GAMBAR TANGAN ============ -->
+<svg class="sprite" aria-hidden="true" width="0" height="0" focusable="false">
+  <defs>
+    <path id="petal-rose" d="M60 60C46 54 36 36 44 21c5-10 18-11 25-2 9 11 5 28-9 41Z"/>
+    <path id="petal-rose-in" d="M60 60C51 55 46 43 51 32c4-7 12-7 16 0 5 8 1 19-7 28Z"/>
+    <path id="petal-peony" d="M70 68C55 61 45 44 53 28c7-13 22-14 31-3 9 11 4 27-14 43Z"/>
+    <path id="petal-peony-in" d="M70 68C60 62 54 50 59 39c4-9 15-9 20-1 6 8 1 21-9 30Z"/>
+    <path id="petal-lily" d="M60 60C45 50 40 26 50 9c5-8 14-7 18 2 6 13 3 33-8 49Z"/>
+    <path id="petal-lily-in" d="M60 60C50 52 47 37 54 24c3-6 9-5 12 1 4 9 1 24-6 35Z"/>
+    <path id="petal-daisy" d="M50 50C44 39 43 25 50 12c7 13 6 27 0 38Z"/>
+  </defs>
+
+  <symbol id="fl-rose" viewBox="0 0 120 120">
+    <g stroke="#592A3C" stroke-width="2.2" stroke-linejoin="round">
+      <use href="#petal-rose" fill="#D95D7E"/>
+      <use href="#petal-rose" fill="#F49BB4" transform="rotate(60 60 60)"/>
+      <use href="#petal-rose" fill="#D95D7E" transform="rotate(120 60 60)"/>
+      <use href="#petal-rose" fill="#F49BB4" transform="rotate(180 60 60)"/>
+      <use href="#petal-rose" fill="#D95D7E" transform="rotate(240 60 60)"/>
+      <use href="#petal-rose" fill="#F49BB4" transform="rotate(300 60 60)"/>
+      <g stroke-width="1.8">
+        <use href="#petal-rose-in" fill="#FFDCE7" transform="rotate(30 60 60)"/>
+        <use href="#petal-rose-in" fill="#FFDCE7" transform="rotate(90 60 60)"/>
+        <use href="#petal-rose-in" fill="#FFDCE7" transform="rotate(150 60 60)"/>
+        <use href="#petal-rose-in" fill="#FFDCE7" transform="rotate(210 60 60)"/>
+        <use href="#petal-rose-in" fill="#FFDCE7" transform="rotate(270 60 60)"/>
+        <use href="#petal-rose-in" fill="#FFDCE7" transform="rotate(330 60 60)"/>
+      </g>
+      <path d="M60 50c-5 0-8 4-6 8 1 4 5 6 9 4 3-1 5-4 3-7-1-2-3-3-5-2" fill="none" stroke="#FFF9F2" stroke-width="2.2" stroke-linecap="round"/>
+      <circle cx="60" cy="59" r="2.2" fill="#D95D7E"/>
+    </g>
+    <path d="M47 87c-9 6-14 14-15 23" fill="none" stroke="#8FAF8B" stroke-width="4" stroke-linecap="round"/>
+    <path d="M37 101c-9-1-15 4-17 10 8 3 15 0 17-10Z" fill="#8FAF8B" stroke="#592A3C" stroke-width="2"/>
+  </symbol>
+
+  <symbol id="fl-peony" viewBox="0 0 140 140">
+    <g stroke="#592A3C" stroke-width="2.1" stroke-linejoin="round">
+      <use href="#petal-peony" fill="#F49BB4"/>
+      <use href="#petal-peony" fill="#FFDCE7" transform="rotate(45 70 70)"/>
+      <use href="#petal-peony" fill="#F49BB4" transform="rotate(90 70 70)"/>
+      <use href="#petal-peony" fill="#FFDCE7" transform="rotate(135 70 70)"/>
+      <use href="#petal-peony" fill="#F49BB4" transform="rotate(180 70 70)"/>
+      <use href="#petal-peony" fill="#FFDCE7" transform="rotate(225 70 70)"/>
+      <use href="#petal-peony" fill="#F49BB4" transform="rotate(270 70 70)"/>
+      <use href="#petal-peony" fill="#FFDCE7" transform="rotate(315 70 70)"/>
+      <g stroke-width="1.8">
+        <use href="#petal-peony-in" fill="#D95D7E" transform="rotate(22 70 70)"/>
+        <use href="#petal-peony-in" fill="#F49BB4" transform="rotate(82 70 70)"/>
+        <use href="#petal-peony-in" fill="#D95D7E" transform="rotate(142 70 70)"/>
+        <use href="#petal-peony-in" fill="#F49BB4" transform="rotate(202 70 70)"/>
+        <use href="#petal-peony-in" fill="#D95D7E" transform="rotate(262 70 70)"/>
+        <use href="#petal-peony-in" fill="#F49BB4" transform="rotate(322 70 70)"/>
+      </g>
+      <circle cx="70" cy="70" r="6.8" fill="#FFE8AE"/>
+      <circle cx="70" cy="70" r="2.4" fill="#D95D7E"/>
+    </g>
+  </symbol>
+
+  <symbol id="fl-lily" viewBox="0 0 120 120">
+    <g stroke="#592A3C" stroke-width="2.1" stroke-linejoin="round">
+      <use href="#petal-lily" fill="#FFF9F2"/>
+      <use href="#petal-lily" fill="#FFDCE7" transform="rotate(60 60 60)"/>
+      <use href="#petal-lily" fill="#FFF9F2" transform="rotate(120 60 60)"/>
+      <use href="#petal-lily" fill="#FFDCE7" transform="rotate(180 60 60)"/>
+      <use href="#petal-lily" fill="#FFF9F2" transform="rotate(240 60 60)"/>
+      <use href="#petal-lily" fill="#FFDCE7" transform="rotate(300 60 60)"/>
+      <g stroke-width="1.7">
+        <use href="#petal-lily-in" fill="#FFE8AE"/>
+        <use href="#petal-lily-in" fill="#FFE8AE" transform="rotate(120 60 60)"/>
+        <use href="#petal-lily-in" fill="#FFE8AE" transform="rotate(240 60 60)"/>
+      </g>
+    </g>
+    <g fill="#D95D7E">
+      <circle cx="55" cy="55" r="2"/><circle cx="66" cy="54" r="1.7"/><circle cx="61" cy="64" r="1.8"/>
+      <circle cx="51" cy="63" r="1.5"/><circle cx="69" cy="63" r="1.4"/>
+    </g>
+    <g stroke="#8FAF8B" stroke-width="2" stroke-linecap="round">
+      <path d="M60 60 52 38"/><path d="M60 60 62 34"/><path d="M60 60 71 40"/>
+    </g>
+    <g fill="#FFE8AE">
+      <circle cx="51" cy="36" r="3"/><circle cx="63" cy="32" r="3"/><circle cx="73" cy="38" r="3"/>
+    </g>
+    <path d="M60 88c-3 11-2 19 2 27" fill="none" stroke="#8FAF8B" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M59 96c-9-3-16 0-20 6 7 4 15 2 20-6Z" fill="#8FAF8B" stroke="#592A3C" stroke-width="1.8"/>
+  </symbol>
+
+  <symbol id="fl-daisy" viewBox="0 0 100 100">
+    <g stroke="#592A3C" stroke-width="1.8" stroke-linejoin="round">
+      <use href="#petal-daisy" fill="#FFF9F2"/>
+      <use href="#petal-daisy" fill="#FFF9F2" transform="rotate(30 50 50)"/>
+      <use href="#petal-daisy" fill="#FFDCE7" transform="rotate(60 50 50)"/>
+      <use href="#petal-daisy" fill="#FFF9F2" transform="rotate(90 50 50)"/>
+      <use href="#petal-daisy" fill="#FFF9F2" transform="rotate(120 50 50)"/>
+      <use href="#petal-daisy" fill="#FFDCE7" transform="rotate(150 50 50)"/>
+      <use href="#petal-daisy" fill="#FFF9F2" transform="rotate(180 50 50)"/>
+      <use href="#petal-daisy" fill="#FFF9F2" transform="rotate(210 50 50)"/>
+      <use href="#petal-daisy" fill="#FFDCE7" transform="rotate(240 50 50)"/>
+      <use href="#petal-daisy" fill="#FFF9F2" transform="rotate(270 50 50)"/>
+      <use href="#petal-daisy" fill="#FFF9F2" transform="rotate(300 50 50)"/>
+      <use href="#petal-daisy" fill="#FFDCE7" transform="rotate(330 50 50)"/>
+      <circle cx="50" cy="50" r="9" fill="#FFE8AE"/>
+      <g fill="#592A3C" stroke="none">
+        <circle cx="50" cy="44" r="1.1"/><circle cx="56" cy="47" r="1.1"/><circle cx="55" cy="54" r="1.1"/><circle cx="45" cy="54" r="1.1"/><circle cx="44" cy="47" r="1.1"/>
+      </g>
+    </g>
+  </symbol>
+
+  <symbol id="fl-blue" viewBox="0 0 100 100">
+    <g fill="#7F93D9" stroke="#592A3C" stroke-width="1.8" stroke-linejoin="round">
+      <ellipse cx="50" cy="28" rx="9" ry="18"/>
+      <ellipse cx="50" cy="28" rx="9" ry="18" transform="rotate(60 50 50)"/>
+      <ellipse cx="50" cy="28" rx="9" ry="18" transform="rotate(120 50 50)"/>
+      <ellipse cx="50" cy="28" rx="9" ry="18" transform="rotate(180 50 50)"/>
+      <ellipse cx="50" cy="28" rx="9" ry="18" transform="rotate(240 50 50)"/>
+      <ellipse cx="50" cy="28" rx="9" ry="18" transform="rotate(300 50 50)"/>
+    </g>
+    <circle cx="50" cy="50" r="7" fill="#FFE8AE" stroke="#592A3C" stroke-width="1.8"/>
+  </symbol>
+
+  <symbol id="s-leaf" viewBox="0 0 100 100">
+    <path d="M18 92C7 63 16 27 53 7c16 29 7 64-35 85Z" fill="#8FAF8B" stroke="#592A3C" stroke-width="2.4"/>
+    <path d="M24 82C34 62 43 43 55 26" fill="none" stroke="#FFF9F2" stroke-width="2.2" stroke-linecap="round" opacity=".65"/>
+    <path d="M34 66c-7-2-13 0-17 5M43 50c-6-1-11 1-14 5M50 36c-5-1-9 1-12 4" fill="none" stroke="#592A3C" stroke-width="1.5" stroke-linecap="round" opacity=".5"/>
+  </symbol>
+
+  <symbol id="s-heart" viewBox="0 0 100 100">
+    <path d="M50 89C30 73 10 56 9 35 8 20 22 9 35 13c7 2 12 7 15 13 3-6 8-11 15-13 13-4 27 7 26 22-1 21-21 38-41 54Z" fill="currentColor" stroke="#592A3C" stroke-width="2.6"/>
+    <path d="M25 27c3-5 9-7 14-5" fill="none" stroke="#FFF9F2" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+  </symbol>
+
+  <symbol id="s-note" viewBox="0 0 100 100">
+    <path d="M34 76V27l32-8v47" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="25" cy="79" rx="11" ry="8" fill="currentColor" stroke="#592A3C" stroke-width="2"/>
+    <ellipse cx="57" cy="69" rx="11" ry="8" fill="currentColor" stroke="#592A3C" stroke-width="2"/>
+    <path d="M34 37l32-8" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="s-arrow" viewBox="0 0 120 120">
+    <path d="M12 92C44 88 77 68 99 26" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+    <path d="M81 26c7-2 14-3 21-3-1 7-3 14-6 21" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+
+  <symbol id="s-sparkle" viewBox="0 0 100 100">
+    <path d="M50 4C55 33 66 44 96 50 66 56 55 67 50 96 45 67 34 56 4 50 34 44 45 33 50 4Z" fill="currentColor" stroke="#592A3C" stroke-width="2"/>
+  </symbol>
+
+  <symbol id="s-star" viewBox="0 0 100 100">
+    <path d="M50 7 61 36l31 3-24 20 8 31-26-17-27 17 9-31L8 39l31-3Z" fill="currentColor" stroke="#592A3C" stroke-width="2.2" stroke-linejoin="round"/>
+  </symbol>
+
+  <symbol id="s-clip" viewBox="0 0 100 100">
+    <path d="M66 16c-13 9-24 21-32 33-6 9-7 18-1 23 7 6 17 1 24-8l15-22c5-7 5-15-1-19-6-3-12 1-17 8L41 52c-4 6-4 11 0 14 4 2 8 0 11-4l8-12" fill="none" stroke="#7F93D9" stroke-width="4" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="s-scribble" viewBox="0 0 160 30">
+    <path d="M6 20C33 9 61 7 88 12c24 5 44 1 65-5M37 24c22-5 44-5 66 0" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+  </symbol>
+
+
+  <symbol id="s-bow" viewBox="0 0 120 80">
+    <g stroke="#592A3C" stroke-width="2.2" stroke-linejoin="round">
+      <path d="M58 36C42 20 20 23 15 40c-4 15 14 25 38 10Z" fill="#F49BB4"/>
+      <path d="M62 36C78 20 100 23 105 40c4 15-14 25-38 10Z" fill="#F49BB4"/>
+      <path d="M57 38C47 34 39 40 41 50c2 9 11 11 19 1Z" fill="#FFDCE7"/>
+      <path d="M63 38C73 34 81 40 79 50c-2 9-11 11-19 1Z" fill="#FFDCE7"/>
+      <path d="M54 48 45 72l11-5 4 7 5-24Z" fill="#D95D7E"/>
+      <path d="M66 48 75 72 64 67l-4 7-5-24Z" fill="#D95D7E"/>
+      <circle cx="60" cy="43" r="7" fill="#D95D7E"/>
+      <path d="M57 40c1-2 4-2 6 0" fill="none" stroke="#FFF9F2" stroke-width="1.6" stroke-linecap="round"/>
+    </g>
+  </symbol>
+
+  <symbol id="s-cherry" viewBox="0 0 100 100">
+    <g stroke="#592A3C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M45 62C43 45 38 32 24 20" fill="none" stroke="#8FAF8B" stroke-width="4"/>
+      <path d="M53 64C58 47 65 35 80 24" fill="none" stroke="#8FAF8B" stroke-width="4"/>
+      <path d="M56 24c7-10 20-10 25 0-8 8-18 8-25 0Z" fill="#8FAF8B"/>
+      <path d="M47 62c-10 2-17 10-17 20 0 9 7 15 16 15 9 0 16-6 16-15 0-10-6-18-15-20Z" fill="#D95D7E"/>
+      <path d="M53 64c10 2 17 10 17 19 0 9-7 15-16 15-9 0-16-6-16-15 0-9 6-17 15-19Z" fill="#E86A8E"/>
+      <path d="M35 83c2-3 6-4 9-1" fill="none" stroke="#FFF9F2" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+      <circle cx="64" cy="88" r="2" fill="#FFF9F2"/>
+    </g>
+  </symbol>
+
+
+  <symbol id="i-camera" viewBox="0 0 120 100">
+    <g stroke="#592A3C" stroke-width="2.4" stroke-linejoin="round">
+      <rect x="10" y="30" width="100" height="54" rx="8" fill="#FFE8AE"/>
+      <path d="M10 40c0-4 3-7 7-7h86c4 0 7 3 7 7v3H10z" fill="#F49BB4"/>
+      <rect x="23" y="18" width="28" height="15" rx="4" fill="#FFDCE7"/>
+      <rect x="82" y="21" width="20" height="9" rx="3" fill="#FFF9F2"/>
+      <circle cx="61" cy="58" r="24" fill="#FFF9F2"/>
+      <circle cx="61" cy="58" r="18" fill="#D95D7E"/>
+      <circle cx="61" cy="58" r="12" fill="#592A3C"/>
+      <circle cx="56" cy="53" r="4" fill="#FFF9F2" opacity=".8"/>
+      <rect x="17" y="36" width="13" height="7" rx="3" fill="#FFF9F2"/>
+      <circle cx="96" cy="38" r="3" fill="#7F93D9"/>
+      <path d="M18 83h84" stroke-width="1.5" opacity=".35"/>
+    </g>
+  </symbol>
+
+  <symbol id="i-watch" viewBox="0 0 100 110">
+    <path d="M50 12c8-7 20-8 30 0" fill="none" stroke="#D95D7E" stroke-width="3" stroke-dasharray="5 4" stroke-linecap="round"/>
+    <circle cx="50" cy="58" r="37" fill="#FFE8AE" stroke="#592A3C" stroke-width="3"/>
+    <circle cx="50" cy="58" r="30" fill="#FFF9F2" stroke="#592A3C" stroke-width="1.5"/>
+    <g stroke="#592A3C" stroke-width="1.5" stroke-linecap="round" opacity=".65">
+      <path d="M50 34v4M50 78v4M26 58h4M70 58h4"/>
+      <path d="M38 40l2 3M60 73l2 3M62 40l-2 3M40 73l-2 3"/>
+    </g>
+    <g stroke="#D95D7E" stroke-width="3" stroke-linecap="round">
+      <path d="M50 58V41"/><path d="M50 58l12 8"/>
+    </g>
+    <circle cx="50" cy="58" r="3.2" fill="#592A3C"/>
+    <rect x="45" y="15" width="10" height="7" rx="2" fill="#F49BB4" stroke="#592A3C" stroke-width="1.5"/>
+    <circle cx="37" cy="47" r="5" fill="#FFF9F2" opacity=".7"/>
+    <path d="M22 80c-6 6-5 14 2 17" fill="none" stroke="#592A3C" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="i-cassette" viewBox="0 0 120 90">
+    <g stroke="#592A3C" stroke-width="2.3" stroke-linejoin="round">
+      <rect x="6" y="8" width="108" height="74" rx="9" fill="#FFDCE7"/>
+      <rect x="16" y="16" width="88" height="28" rx="4" fill="#FFF9F2"/>
+      <g fill="#D95D7E" stroke="none">
+        <circle cx="28" cy="25" r="3"/><circle cx="35" cy="32" r="2"/><circle cx="42" cy="23" r="2.3"/>
+        <circle cx="86" cy="25" r="3"/><circle cx="79" cy="33" r="2"/><circle cx="93" cy="32" r="2.2"/>
+      </g>
+      <path d="M45 31h30" stroke="#F49BB4" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="38" cy="57" r="13" fill="#592A3C"/>
+      <circle cx="38" cy="57" r="8" fill="#FFE8AE"/>
+      <circle cx="82" cy="57" r="13" fill="#592A3C"/>
+      <circle cx="82" cy="57" r="8" fill="#FFE8AE"/>
+      <g fill="#592A3C" stroke="none">
+        <rect x="36.5" y="48" width="3" height="7" rx="1"/><rect x="36.5" y="59" width="3" height="7" rx="1"/>
+        <rect x="80.5" y="48" width="3" height="7" rx="1"/><rect x="80.5" y="59" width="3" height="7" rx="1"/>
+      </g>
+      <path d="M38 57h44" stroke="#592A3C" stroke-width="2" opacity=".4"/>
+      <path d="M24 78h72l-8-10H32z" fill="#F49BB4" opacity=".6"/>
+      <circle cx="12" cy="13" r="1.6" fill="#592A3C"/><circle cx="108" cy="13" r="1.6" fill="#592A3C"/>
+      <circle cx="12" cy="77" r="1.6" fill="#592A3C"/><circle cx="108" cy="77" r="1.6" fill="#592A3C"/>
+    </g>
+  </symbol>
+
+  <symbol id="i-bouquet" viewBox="0 0 100 120">
+    <g stroke="#8FAF8B" stroke-width="2.2" fill="none" stroke-linecap="round">
+      <path d="M50 64 38 100"/><path d="M50 64 50 104"/><path d="M50 64 63 100"/>
+      <path d="M43 74c-7 2-11 7-10 13"/><path d="M57 74c7 2 11 7 10 13"/>
+    </g>
+    <g fill="#8FAF8B" stroke="#592A3C" stroke-width="1.6">
+      <path d="M43 78c-8-1-14 3-16 8 7 3 14 0 16-8Z"/>
+      <path d="M58 80c8-1 14 3 16 8-7 3-14 0-16-8Z"/>
+    </g>
+    <use href="#fl-rose" x="22" y="16" width="36" height="36"/>
+    <use href="#fl-peony" x="44" y="8" width="34" height="34"/>
+    <use href="#fl-lily" x="38" y="32" width="30" height="30"/>
+    <use href="#fl-daisy" x="18" y="38" width="24" height="24"/>
+    <path d="M34 62h32l-7 48H41z" fill="#FFE8AE" stroke="#592A3C" stroke-width="2"/>
+    <path d="M34 62h32l-2 10c-9-5-19-5-28 0z" fill="#FFF9F2" opacity=".7"/>
+    <path d="M41 92h18" stroke="#D95D7E" stroke-width="4" stroke-linecap="round"/>
+    <path d="M50 92c-7-6-13-1-9 4 3 3 9 1 9-4Zm0 0c7-6 13-1 9 4-3 3-9 1-9-4Z" fill="#D95D7E" stroke="#592A3C" stroke-width="1.4"/>
+  </symbol>
+
+  <symbol id="i-radio" viewBox="0 0 110 90">
+    <g stroke="#592A3C" stroke-width="2.3" stroke-linejoin="round">
+      <rect x="8" y="22" width="94" height="58" rx="8" fill="#FFDCE7"/>
+      <rect x="16" y="30" width="48" height="42" rx="4" fill="#592A3C"/>
+      <g fill="#FFE8AE" stroke="none" opacity=".55">
+        <circle cx="24" cy="38" r="1.6"/><circle cx="32" cy="38" r="1.6"/><circle cx="40" cy="38" r="1.6"/><circle cx="48" cy="38" r="1.6"/><circle cx="56" cy="38" r="1.6"/>
+        <circle cx="24" cy="48" r="1.6"/><circle cx="32" cy="48" r="1.6"/><circle cx="40" cy="48" r="1.6"/><circle cx="48" cy="48" r="1.6"/><circle cx="56" cy="48" r="1.6"/>
+        <circle cx="24" cy="58" r="1.6"/><circle cx="32" cy="58" r="1.6"/><circle cx="40" cy="58" r="1.6"/><circle cx="48" cy="58" r="1.6"/><circle cx="56" cy="58" r="1.6"/>
+      </g>
+      <rect x="70" y="30" width="24" height="12" rx="2" fill="#FFF9F2"/>
+      <path d="M74 34h16M74 37h9" stroke="#D95D7E" stroke-width="1.4"/>
+      <circle cx="76" cy="61" r="7" fill="#FFE8AE"/>
+      <circle cx="94" cy="61" r="7" fill="#F49BB4"/>
+      <path d="M79 57l3 4-3 4" fill="none" stroke-width="1.4"/>
+      <path d="M20 22 34 9" stroke="#D95D7E" stroke-width="2.4" stroke-linecap="round"/>
+      <circle cx="35" cy="9" r="2.4" fill="#7F93D9"/>
+    </g>
+  </symbol>
+
+  <symbol id="i-tv" viewBox="0 0 120 100">
+    <g stroke="#592A3C" stroke-width="2.3" stroke-linejoin="round">
+      <path d="M46 26 30 8M74 26 90 8" fill="none" stroke-width="2.6" stroke-linecap="round"/>
+      <rect x="12" y="26" width="82" height="60" rx="9" fill="#FFF9F2"/>
+      <rect x="19" y="33" width="66" height="44" rx="7" fill="#7F93D9"/>
+      <path d="M25 68c10-11 20-5 28-13s12-17 26-15" fill="none" stroke="#FFF9F2" stroke-width="2.4" opacity=".6"/>
+      <g fill="#FFF9F2" opacity=".25" stroke="none">
+        <rect x="19" y="45" width="66" height="1.4"/><rect x="19" y="58" width="66" height="1.4"/><rect x="19" y="71" width="66" height="1.4"/>
+      </g>
+      <circle cx="100" cy="42" r="5" fill="#FFE8AE"/><circle cx="100" cy="57" r="5" fill="#F49BB4"/><circle cx="100" cy="72" r="4" fill="#D95D7E"/>
+      <rect x="18" y="86" width="10" height="5" rx="2" fill="#592A3C" opacity=".6"/><rect x="78" y="86" width="10" height="5" rx="2" fill="#592A3C" opacity=".6"/>
+    </g>
+  </symbol>
+
+  <symbol id="i-vinyl" viewBox="0 0 100 100">
+    <circle cx="50" cy="50" r="46" fill="#592A3C" stroke="#592A3C" stroke-width="2"/>
+    <g fill="none" stroke="#FFDCE7" stroke-width=".8" opacity=".55">
+      <circle cx="50" cy="50" r="41"/><circle cx="50" cy="50" r="37"/><circle cx="50" cy="50" r="33"/><circle cx="50" cy="50" r="29"/><circle cx="50" cy="50" r="25"/>
+    </g>
+    <circle cx="50" cy="50" r="19" fill="#F49BB4" stroke="#FFF9F2" stroke-width="1.2"/>
+    <path d="M50 44c-4-4-2-9 2-11 4 4 4 9 0 12" fill="#FFF9F2" opacity=".85"/>
+    <text x="50" y="61" text-anchor="middle" font-family="Gaegu, cursive" font-size="6" letter-spacing="1" fill="#592A3C">our song</text>
+    <circle cx="50" cy="50" r="2.8" fill="#FFF9F2"/>
+    <path d="M14 34c10-8 22-12 34-13" fill="none" stroke="#FFF9F2" stroke-width="2.4" opacity=".16" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="i-note" viewBox="0 0 100 100">
+    <g stroke="#7F93D9" stroke-width="4.5" stroke-linecap="round" fill="none">
+      <path d="M34 74V27l32-8v46"/>
+      <path d="M34 37l32-8"/>
+    </g>
+    <ellipse cx="24" cy="77" rx="12" ry="8" fill="#F49BB4" stroke="#592A3C" stroke-width="2"/>
+    <ellipse cx="56" cy="67" rx="12" ry="8" fill="#F49BB4" stroke="#592A3C" stroke-width="2"/>
+  </symbol>
+
+  <symbol id="s-cake" viewBox="0 0 160 140">
+    <g fill="none" stroke="#7F93D9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M30 122h100M36 122V72h88v50"/>
+      <path d="M36 92c12 8 20 8 30 0 10 8 20 8 30 0 10 8 20 8 28 0"/>
+      <path d="M55 72V56h50v16"/>
+      <path d="M55 64c8 6 14 6 22 0 8 6 16 6 24 0"/>
+      <path d="M80 56V34M74 34h12" />
+      <path d="M80 28c-6-6-2-13 3-16 4 6 5 12-3 16Z" fill="#FFE8AE"/>
+    </g>
+    <g fill="#D95D7E" stroke="#592A3C" stroke-width="2">
+      <circle cx="52" cy="106" r="4"/><circle cx="80" cy="112" r="4"/><circle cx="106" cy="104" r="4"/>
+    </g>
+  </symbol>
+</svg>
+
+<!-- ============ 1. AMPLOP ============ -->
+<section class="scene scene-envelope active" id="sceneEnvelope">
+  <div class="board" id="board">
+
+    <div class="top-tag enter" id="topTag">
+      <span>scrapbook cinta</span>
+      <b>no. 01</b>
+    </div>
+
+    <div class="postage-wrap enter" id="postageWrap">
+      <div class="postage" aria-hidden="true">
+        <span class="postage-age" data-usia>20</span>
+        <svg class="postage-flower" viewBox="0 0 120 120"><use href="#fl-rose"/></svg>
+        <span class="postage-name" data-nama>BILA</span>
+      </div>
+      <div class="postmark" aria-hidden="true">
+        <span id="postmarkDay">18 DES</span>
+        <strong id="postmarkYear">2026</strong>
+        <span id="postmarkFor">UNTUK BILA</span>
+      </div>
+      <span class="tape tape-butter postage-tape" aria-hidden="true"></span>
+    </div>
+
+    <h1 class="hero" id="hero" aria-label="Happy Birthday, Bila">
+      <span class="word word-happy">Happy</span>
+      <span class="word word-birthday">Birthday</span>
+      <span class="name-tape">
+        <span class="name-tape-inner">
+          <span class="hero-name" data-nama>Bila</span>
+          <svg class="name-heart" viewBox="0 0 100 100" aria-hidden="true"><use href="#s-heart"/></svg>
+        </span>
+      </span>
+    </h1>
+
+    <div class="psst enter" id="psst">
+      <p>psst —<br>suratnya di dalam<br>amplop ini.</p>
+      <svg class="psst-arrow" viewBox="0 0 120 120" aria-hidden="true"><use href="#s-arrow"/></svg>
+    </div>
+
+    <div class="envelope-wrap enter" id="envelopeWrap">
+      <span class="tape tape-pink tape-a" aria-hidden="true"></span>
+      <span class="tape tape-butter tape-b" aria-hidden="true"></span>
+
+      <button class="envelope" id="envelope" type="button" aria-label="Buka amplop untuk Bila">
+        <span class="env-back" aria-hidden="true"></span>
+
+        <span class="env-letter" id="envLetter" aria-hidden="true">
+          <span class="letter-paper">
+            <span class="letter-kicker">sebuah surat kecil</span>
+            <span class="letter-big">Happy<br>Birthday</span>
+            <span class="letter-name" data-nama>Bila</span>
+            <span class="letter-msg" id="letterMsg">Ada banyak hal yang ingin aku rayakan bersamamu.</span>
+            <svg class="letter-rose" viewBox="0 0 120 120"><use href="#fl-rose"/></svg>
+            <span class="letter-sign">— Rizki</span>
+          </span>
+        </span>
+
+        <span class="env-front" aria-hidden="true">
+          <span class="address">
+            <span class="address-small">untuk</span>
+            <span class="address-name" data-nama>Bila</span>
+            <span class="address-note">di rumah yang paling nyaman</span>
+          </span>
+          <span class="from">dari <b data-nama-kamu>Rizki</b></span>
+        </span>
+
+        <span class="env-flap" id="envFlap" aria-hidden="true">
+          <span class="flap-liner"></span>
+        </span>
+
+        <span class="seal" id="seal" aria-hidden="true">
+          <span class="seal-blob"></span>
+          <span class="seal-half left">
+            <svg viewBox="0 0 100 100">
+              <path d="M50 89C30 73 10 56 9 35 8 20 22 9 35 13c7 2 12 7 15 13 3-6 8-11 15-13 13-4 27 7 26 22-1 21-21 38-41 54Z" fill="#D95D7E" stroke="#592A3C" stroke-width="3"/>
+              <path d="M23 27c3-5 9-7 14-5" fill="none" stroke="#FFDCE7" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+              <text x="50" y="62" text-anchor="middle" font-family="Shrikhand" font-size="30" fill="#FFF9F2">B</text>
+            </svg>
+          </span>
+          <span class="seal-half right">
+            <svg viewBox="0 0 100 100">
+              <path d="M50 89C30 73 10 56 9 35 8 20 22 9 35 13c7 2 12 7 15 13 3-6 8-11 15-13 13-4 27 7 26 22-1 21-21 38-41 54Z" fill="#D95D7E" stroke="#592A3C" stroke-width="3"/>
+              <text x="50" y="62" text-anchor="middle" font-family="Shrikhand" font-size="30" fill="#FFF9F2">B</text>
+            </svg>
+          </span>
+          <span class="seal-crack"></span>
+        </span>
+
+        <span class="airmail" aria-hidden="true"></span>
+        <span class="open-hint" id="openHint">ketuk segelnya</span>
+      </button>
+    </div>
+
+    <div class="charm charm-tag" id="charmTag" aria-hidden="true">
+      <span class="charm-string"></span>
+      <span class="tag20" data-usia>20</span>
+    </div>
+
+    <div class="charm charm-daisy" id="charmDaisy" aria-hidden="true">
+      <svg viewBox="0 0 100 100"><use href="#fl-daisy"/></svg>
+    </div>
+
+    <div class="date-ticket enter" id="dateTicket" aria-hidden="true">
+      <span class="date-kicker">save the date</span>
+      <span class="date-big" id="dateBig">18 · 12</span>
+      <span class="date-year" id="dateYear">2026 · 20 tahun</span>
+    </div>
+
+
+    <div class="mini-tag enter" id="miniTag" aria-hidden="true">
+      <svg class="mt-bow" viewBox="0 0 120 80"><use href="#s-bow"/></svg>
+      <span class="mt-text">birthday girl</span>
+      <svg class="mt-cherry" viewBox="0 0 100 100"><use href="#s-cherry"/></svg>
+      <svg class="mt-star" viewBox="0 0 100 100"><use href="#s-sparkle"/></svg>
+    </div>
+
+    <div class="table-strip enter" id="tableStrip" aria-hidden="true">
+      <div class="strip-gingham"></div>
+      <p class="strip-text">dibuat pelan-pelan, dengan cinta</p>
+      <span class="strip-sign">— Rizki</span>
+      <svg class="strip-heart" viewBox="0 0 100 100"><use href="#s-heart"/></svg>
+    </div>
+
+    <button class="music-tag enter" id="musicTag" type="button" aria-pressed="false">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#s-note"/></svg>
+      <span class="music-word">musik</span>
+      <span class="music-dot" aria-hidden="true"></span>
+    </button>
+
+    <div class="page-stamp" aria-hidden="true">
+      <span>est. 2026</span>
+      <svg viewBox="0 0 100 100"><use href="#s-star"/></svg>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 2. LEDAKAN BUNGA ============ -->
+<div class="bloom" id="bloom" aria-hidden="true">
+  <div class="bloom-wash"></div>
+  <div class="bloom-field" id="bloomField"></div>
+</div>
+
+<!-- ============ 3. KUE ============ -->
+<section class="scene scene-cake" id="sceneCake" aria-label="Kue ulang tahun">
+  <div class="cake-board">
+    <span class="cake-tape cake-tape-a" aria-hidden="true"></span>
+    <span class="cake-tape cake-tape-b" aria-hidden="true"></span>
+    <span class="cake-spark sp1" aria-hidden="true"><svg viewBox="0 0 100 100"><use href="#s-sparkle"/></svg></span>
+    <span class="cake-spark sp2" aria-hidden="true"><svg viewBox="0 0 100 100"><use href="#s-sparkle"/></svg></span>
+    <span class="cake-cherry-top" aria-hidden="true"><svg viewBox="0 0 100 100"><use href="#s-cherry"/></svg></span>
+    <span class="cake-bow-top" aria-hidden="true"><svg viewBox="0 0 120 80"><use href="#s-bow"/></svg></span>
+
+    <header class="cake-head">
+      <p class="page-kicker">02 — make a wish</p>
+      <p class="cake-hello">happy birthday,</p>
+      <h1 class="cake-name" data-nama>Bila</h1>
+      <span class="cake-age"><b data-usia>20</b> tahun</span>
+      <p class="cake-line">semoga tahun ini penuh hal-hal baik</p>
+    </header>
+
+    <div class="cake-stage">
+      <div class="cake" id="cake">
+        <span class="cake-stand" aria-hidden="true"></span>
+        <span class="cake-tier tier1">
+          <span class="frosting"></span><span class="sprinkles"></span><span class="tier-ribbon"></span>
+        </span>
+        <span class="cake-tier tier2">
+          <span class="frosting"></span><span class="sprinkles"></span><span class="tier-ribbon"></span>
+        </span>
+        <span class="cake-tier tier3">
+          <span class="frosting"></span><span class="sprinkles"></span>
+        </span>
+        <span class="cake-candles" id="cakeCandles"></span>
+        <span class="cake-topper" aria-hidden="true"><i></i><b data-usia>20</b></span>
+        <span class="cake-cherry cherry-a" aria-hidden="true"><svg viewBox="0 0 100 100"><use href="#s-cherry"/></svg></span>
+        <span class="cake-cherry cherry-b" aria-hidden="true"><svg viewBox="0 0 100 100"><use href="#s-cherry"/></svg></span>
+        <span class="cake-bow" aria-hidden="true"><svg viewBox="0 0 120 80"><use href="#s-bow"/></svg></span>
+      </div>
+      <p class="cake-hint" id="cakeHint">ketuk lilinnya satu-satu</p>
+    </div>
+
+    <div class="wish-card" id="wishCard">
+      <span class="wish-tape" aria-hidden="true"></span>
+      <p class="wish-title">make a wish</p>
+      <p class="wish-text">semoga semua doa baikmu menemukan jalannya.</p>
+      <button class="paper-btn rose" id="cakeNext" type="button">buka kejutan</button>
+    </div>
+
+    <div class="cake-date">
+      <span class="cake-date-kicker">save the date</span>
+      <b>18 · 12 · 2026</b>
+    </div>
+    <p class="cake-note">psst... jangan lupa tiup lilinnya</p>
+    <div class="table-cloth" aria-hidden="true">
+      <div class="table-cloth-band"></div>
+      <p>dibuat pelan-pelan, dengan cinta</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4. MENU ============ -->
+<section class="scene scene-menu" id="sceneMenu" aria-label="Pilih kejutan">
+  <div class="menu-board">
+    <span class="menu-spark ms1" aria-hidden="true"><svg viewBox="0 0 100 100"><use href="#s-sparkle"/></svg></span>
+    <span class="menu-bow" aria-hidden="true"><svg viewBox="0 0 120 80"><use href="#s-bow"/></svg></span>
+    <header class="menu-head">
+      <p class="page-kicker">03 — choose your surprise</p>
+      <h1 class="menu-title">Pilih<br><em>kejutan</em></h1>
+      <p class="menu-sub">four little worlds, all for you</p>
+    </header>
+    <p class="menu-note" id="menuNote">buka satu-satu, ya</p>
+
+    <div class="menu-grid">
+      <button class="surprise s1" type="button" data-page="journey">
+        <span class="surprise-tape" aria-hidden="true"></span>
+        <span class="surprise-art"><svg viewBox="0 0 120 100"><use href="#i-camera"/></svg></span>
+        <span class="surprise-label">Journey</span>
+        <span class="surprise-sub">our little moments</span>
+        <span class="badge" aria-hidden="true"><svg viewBox="0 0 100 100"><use href="#s-star"/></svg></span>
+      </button>
+      <button class="surprise s2" type="button" data-page="moment">
+        <span class="surprise-tape" aria-hidden="true"></span>
+        <span class="surprise-art"><svg viewBox="0 0 100 110"><use href="#i-watch"/></svg></span>
+        <span class="surprise-label">Moment</span>
+        <span class="surprise-sub">a letter for you</span>
+        <span class="badge" aria-hidden="true"><svg viewBox="0 0 100 100"><use href="#s-star"/></svg></span>
+      </button>
+      <button class="surprise s3" type="button" data-page="playlist">
+        <span class="surprise-tape" aria-hidden="true"></span>
+        <span class="surprise-art"><svg viewBox="0 0 120 90"><use href="#i-cassette"/></svg></span>
+        <span class="surprise-label">Playlist</span>
+        <span class="surprise-sub">songs for you</span>
+        <span class="badge" aria-hidden="true"><svg viewBox="0 0 100 100"><use href="#s-star"/></svg></span>
+      </button>
+      <button class="surprise s4" type="button" data-page="foryou">
+        <span class="surprise-tape" aria-hidden="true"></span>
+        <span class="surprise-art"><svg viewBox="0 0 100 120"><use href="#i-bouquet"/></svg></span>
+        <span class="surprise-label">For You</span>
+        <span class="surprise-sub">a bouquet for you</span>
+        <span class="badge" aria-hidden="true"><svg viewBox="0 0 100 100"><use href="#s-star"/></svg></span>
+      </button>
+    </div>
+
+    <div class="final-cta" id="finalCta" hidden>
+      <span class="final-cta-bow" aria-hidden="true"><svg viewBox="0 0 120 80"><use href="#s-bow"/></svg></span>
+      <p class="final-cta-script">one more thing...</p>
+      <button class="paper-btn rose" id="toFinal" type="button">buka penutup</button>
+    </div>
+    <p class="menu-foot">semuanya tentang kamu</p>
+    <div class="menu-bottom-note" aria-hidden="true">
+      <span class="mbt-tape"></span>
+      <span>take your time,</span><b>birthday girl.</b>
+      <svg viewBox="0 0 100 100"><use href="#s-heart"/></svg>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5. JOURNEY ============ -->
+<section class="scene scene-journey" id="sceneJourney" aria-label="Journey">
+  <div class="page-board">
+    <header class="page-head">
+      <span class="page-kicker">01 / Journey</span>
+    </header>
+    <h1 class="page-title">Our<br><em>Journey</em></h1>
+    <p class="page-sub">geser, balik, dan susun ulang</p>
+
+    <div class="journey-head-note" aria-hidden="true">
+      <span class="jhn-tape"></span>
+      <span>ten little moments,</span>
+      <b>one favorite person.</b>
+      <svg viewBox="0 0 100 100"><use href="#s-heart"/></svg>
+    </div>
+
+    <div class="journey-board" id="journeyBoard">
+      <svg class="journey-thread" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M 47 0 C 64 12, 30 23, 45 36 C 58 48, 30 59, 43 72 C 54 83, 47 92, 51 100" vector-effect="non-scaling-stroke"/>
+      </svg>
+
+      <div class="journey-spine" aria-hidden="true">
+        <span class="js-line"></span>
+        <span class="js-label">our little story</span>
+        <svg class="js-charm jc1" viewBox="0 0 100 100"><use href="#s-heart"/></svg>
+        <svg class="js-charm jc2" viewBox="0 0 100 100"><use href="#s-star"/></svg>
+        <svg class="js-charm jc3" viewBox="0 0 100 100"><use href="#fl-daisy"/></svg>
+      </div>
+
+      <aside class="journey-rail" aria-hidden="true">
+        <span class="jr-line"></span>
+        <span class="jr-label">the little things</span>
+        <span class="jr-note">our little<br><b>archive</b></span>
+        <svg class="jr-flower jr-daisy" viewBox="0 0 100 100"><use href="#fl-daisy"/></svg>
+        <span class="jr-ticket">est.<br><b>2026</b></span>
+        <svg class="jr-flower jr-peony" viewBox="0 0 140 140"><use href="#fl-peony"/></svg>
+        <span class="jr-script">with love</span>
+      </aside>
+
+      <span class="journey-washi jw1" aria-hidden="true"></span>
+      <span class="journey-washi jw2" aria-hidden="true"></span>
+      <span class="journey-washi jw3" aria-hidden="true"></span>
+      <span class="journey-washi jw4" aria-hidden="true"></span>
+
+      <span class="journey-note" aria-hidden="true">little moments, big feelings</span>
+      <span class="journey-star js1" aria-hidden="true"><svg viewBox="0 0 100 100"><use href="#s-star"/></svg></span>
+      <span class="journey-star js2" aria-hidden="true"><svg viewBox="0 0 100 100"><use href="#s-sparkle"/></svg></span>
+      <span class="journey-camera" aria-hidden="true"><svg viewBox="0 0 120 100"><use href="#i-camera"/></svg></span>
+      <!-- kartu foto diisi JS -->
+    </div>
+    <p class="drag-hint">tarik fotonya · ketuk untuk balik</p>
+
+    <div class="counter-ticket" id="counterTicket">
+      <span class="counter-label">sudah bersama</span>
+      <div class="counter-row">
+        <span><b id="days">0</b><i>hari</i></span>
+        <span><b id="hours">00</b><i>jam</i></span>
+        <span><b id="mins">00</b><i>menit</i></span>
+        <span><b id="secs">00</b><i>detik</i></span>
+      </div>
+      <span class="counter-since" id="sinceLabel">sejak 26 Juni 2026</span>
+    </div>
+    <div class="page-end"><button class="back-tag" type="button" data-back>kembali ke menu</button></div>
+  </div>
+</section>
+
+<!-- ============ 6. MOMENT ============ -->
+<section class="scene scene-moment" id="sceneMoment" aria-label="Moment">
+  <div class="page-board">
+    <header class="page-head">
+      <span class="page-kicker">02 / Moment</span>
+    </header>
+    <h1 class="moment-name" data-nama>Bila</h1>
+    <p class="moment-sub">a letter, written just for you</p>
+
+    <div class="letter-scene">
+      <span class="letter-washi lw1" aria-hidden="true"></span>
+      <span class="letter-washi lw2" aria-hidden="true"></span>
+      <div class="letter-wrap">
+      <article class="letter-paper" id="letterPaper">
+        <span class="letter-hole h1" aria-hidden="true"></span>
+        <span class="letter-hole h2" aria-hidden="true"></span>
+        <span class="letter-hole h3" aria-hidden="true"></span>
+        <div class="letter-ghost" id="letterGhost" aria-hidden="true"></div>
+        <div class="letter-typed" id="letterText"></div>
+        <span class="letter-sign" id="letterSign">— Rizki</span>
+        <button class="skip-letter" id="skipLetter" type="button">ketuk untuk lewati</button>
+      </article>
+        <span class="letter-stamp" aria-hidden="true">
+          <svg viewBox="0 0 100 100"><use href="#s-heart"/></svg>
+          <b>18·12</b><i>2026</i>
+        </span>
+        <span class="letter-postmark" aria-hidden="true">untuk<br>bila</span>
+        <span class="letter-seal" aria-hidden="true">R</span>
+      </div>
+
+      <div class="moment-side">
+        <figure class="moment-frame">
+          <div class="moment-photo">
+            <img id="momentPhoto" src="assets/photos/foto1.jpg" alt="Foto kenangan" onerror="this.classList.add('is-missing')">
+            <span class="moment-photo-ph" aria-hidden="true"><svg viewBox="0 0 100 100"><use href="#s-heart"/></svg><em>foto kamu</em></span>
+          </div>
+          <figcaption>the birthday girl</figcaption>
+          <span class="frame-tape" aria-hidden="true"></span>
+        </figure>
+
+        <div class="moment-strip" aria-hidden="true">
+          <span class="strip-tape"></span>
+          <div class="strip-photos">
+            <img src="assets/photos/foto1.jpg" alt="" loading="lazy" style="object-position:50% 30%">
+            <img src="assets/photos/foto2.jpg" alt="" loading="lazy" style="object-position:50% 30%">
+            <img src="assets/photos/foto3.jpg" alt="" loading="lazy" style="object-position:50% 25%">
+          </div>
+          <span class="strip-cap">a few more frames of us</span>
+        </div>
+
+        <div class="moment-ps">
+          <span class="ps-tape" aria-hidden="true"></span>
+          <p>P.S. masih banyak yang ingin aku ceritain — pelan-pelan, ya.</p>
+          <span class="ps-sign">— Rizki</span>
+        </div>
+      </div>
+
+      <div class="moment-decor" aria-hidden="true">
+        <svg class="mv-watch" viewBox="0 0 100 110"><use href="#i-watch"/></svg>
+        <svg class="mv-vinyl" id="momentVinyl" viewBox="0 0 100 100"><use href="#i-vinyl"/></svg>
+        <svg class="mv-rose" viewBox="0 0 120 120"><use href="#fl-rose"/></svg>
+        <svg class="mv-note" viewBox="0 0 100 100"><use href="#i-note"/></svg>
+        <span class="mv-tag">xoxo</span>
+      </div>
+    </div>
+
+    <div class="page-end"><button class="back-tag" type="button" data-back>kembali ke menu</button></div>
+  </div>
+</section>
+
+<!-- ============ 7. PLAYLIST ============ -->
+<section class="scene scene-playlist" id="scenePlaylist" aria-label="Playlist">
+  <div class="page-board">
+    <header class="page-head">
+      <span class="page-kicker light">03 / Playlist</span>
+    </header>
+    <h1 class="page-title light">Songs<br><em>for you</em></h1>
+    <p class="page-sub light">putar, tutup mata, ingat kita</p>
+
+    <div class="cassette-stage">
+      <div class="cassette" id="cassette" aria-hidden="true">
+        <span class="cass-label"><span class="cass-flowers"><svg viewBox="0 0 100 100"><use href="#fl-rose"/></svg><svg viewBox="0 0 100 100"><use href="#fl-lily"/></svg></span><span class="cass-title">songs for Bila</span></span>
+        <span class="reel reel-l"><i></i></span>
+        <span class="reel reel-r"><i></i></span>
+        <span class="cass-bottom"></span>
+      </div>
+      <div class="radio-sticker" aria-hidden="true"><svg viewBox="0 0 110 90"><use href="#i-radio"/></svg></div>
+      <div class="neon-notes" aria-hidden="true">
+        <svg class="n1" viewBox="0 0 100 100"><use href="#i-note"/></svg>
+        <svg class="n2" viewBox="0 0 100 100"><use href="#i-note"/></svg>
+      </div>
+      <span class="cass-tag" aria-hidden="true">side A</span>
+    </div>
+
+    <ul class="song-list" id="songList" aria-label="Daftar lagu"></ul>
+
+    <div class="liner">
+      <span class="liner-tape" aria-hidden="true"></span>
+      <p class="liner-head">liner notes</p>
+      <p class="liner-body">Lagu-lagu ini yang bikin aku ingat kamu, lirik yang kamu nyanyikan kadang salah, karaoke di mobil ketika perjalanan, suara kamu yang lucu ketika bernyanyi, dan debat kita tentang lagu.</p>
+      <p class="liner-sign">— Rizki, 18 Desember</p>
+      <span class="liner-tag" aria-hidden="true">for the car rides</span>
+    </div>
+
+    <div class="tv-frame">
+      <div class="tv-screen">
+        <video id="specialVideo" playsinline preload="metadata" controls aria-label="Video spesial"></video>
+        <div class="video-ph" id="videoPh">
+          <span class="ph-play" aria-hidden="true">▶</span>
+          <strong>video belum ada</strong>
+          <span>taruh file di <code>assets/video/video-spesial.mp4</code></span>
+        </div>
+      </div>
+      <div class="tv-controls" aria-hidden="true">
+        <span class="tv-knob"></span><span class="tv-knob"></span><span class="tv-led"></span><span class="tv-brand">B + R</span>
+      </div>
+    </div>
+    <p class="video-cap" id="videoCap">a little moving memory</p>
+    <div class="page-end"><button class="back-tag light" type="button" data-back>kembali ke menu</button></div>
+  </div>
+</section>
+
+<!-- ============ 8. FOR YOU ============ -->
+<section class="scene scene-foryou" id="sceneForYou" aria-label="For You">
+  <div class="page-board">
+    <header class="page-head">
+      <span class="page-kicker">04 / For You</span>
+    </header>
+    <h1 class="page-title">For<br><em>You</em></h1>
+    <p class="page-sub">a bouquet that never wilts</p>
+
+    <div class="foryou-tag" aria-hidden="true">
+      <span class="fy-tape"></span>
+      <b>six little reasons</b>
+      <span>all for you</span>
+      <svg viewBox="0 0 100 100"><use href="#s-heart"/></svg>
+    </div>
+
+    <div class="bouquet-stage">
+      <div class="bouquet" id="bouquet">
+        <span class="bouquet-stems" aria-hidden="true"><svg viewBox="0 0 220 260"><g stroke="#8FAF8B" stroke-width="3" fill="none" stroke-linecap="round"><path d="M110 120C100 150 86 190 72 240"/><path d="M110 120C110 160 110 200 110 245"/><path d="M110 120C120 150 134 190 148 240"/><path d="M110 125C92 142 74 154 54 164"/><path d="M110 125c18 17 38 30 58 40"/></g><g fill="#8FAF8B" stroke="#592A3C" stroke-width="1.8"><path d="M92 172c-16-2-28 6-32 16 16 4 29-1 32-16Z"/><path d="M128 188c16-2 28 6 32 16-16 4-29-1-32-16Z"/><path d="M110 216c-12-7-25-6-32 3 11 8 23 8 32-3Z"/></g></svg></span>
+        <span class="bouquet-wrap" aria-hidden="true"></span>
+        <span class="bouquet-ribbon" aria-hidden="true"><svg viewBox="0 0 120 80"><use href="#s-bow"/></svg></span>
+        <button class="bq bq1" type="button" data-reason="0" aria-label="Bunga 1"><svg viewBox="0 0 120 120"><use href="#fl-rose"/></svg></button>
+        <button class="bq bq2" type="button" data-reason="1" aria-label="Bunga 2"><svg viewBox="0 0 140 140"><use href="#fl-peony"/></svg></button>
+        <button class="bq bq3" type="button" data-reason="2" aria-label="Bunga 3"><svg viewBox="0 0 120 120"><use href="#fl-lily"/></svg></button>
+        <button class="bq bq4" type="button" data-reason="3" aria-label="Bunga 4"><svg viewBox="0 0 100 100"><use href="#fl-daisy"/></svg></button>
+        <button class="bq bq5" type="button" data-reason="4" aria-label="Bunga 5"><svg viewBox="0 0 120 120"><use href="#fl-rose"/></svg></button>
+        <button class="bq bq6" type="button" data-reason="5" aria-label="Bunga 6"><svg viewBox="0 0 140 140"><use href="#fl-peony"/></svg></button>
+        <span class="bq-star bq-star1" aria-hidden="true"><svg viewBox="0 0 100 100"><use href="#s-star"/></svg></span>
+        <span class="bq-star bq-star2" aria-hidden="true"><svg viewBox="0 0 100 100"><use href="#s-sparkle"/></svg></span>
+      </div>
+      <div class="reason-note" id="reasonNote">
+        <span class="reason-tape" aria-hidden="true"></span>
+        <p id="reasonText">ketuk tiap bunga, ada satu alasan di baliknya.</p>
+        <span class="reason-sign">— Rizki</span>
+      </div>
+    </div>
+
+    <article class="short-letter">
+      <span class="short-bow" aria-hidden="true"><svg viewBox="0 0 120 80"><use href="#s-bow"/></svg></span>
+      <p class="short-kicker">a little note</p>
+      <p class="short-body" id="shortNote"></p>
+      <span class="short-sign">— Rizki</span>
+    </article>
+
+    <section class="coupon-section" aria-label="Kupon Sayang">
+      <p class="coupon-kicker">khusus buat sayang</p>
+      <h2 class="coupon-title">Kupon <em>Sayang</em></h2>
+      <p class="coupon-sub">klaim kapan pun kamu mau, ya.</p>
+      <div class="coupon-list" id="couponList"></div>
+      <p class="coupon-foot"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#s-heart"/></svg>berlaku selamanya · tanpa tanggal kedaluwarsa</p>
+    </section>
+    <div class="page-end"><button class="back-tag" type="button" data-back>kembali ke menu</button></div>
+  </div>
+</section>
+
+<!-- ============ 9. PENUTUP ============ -->
+<section class="scene scene-final" id="sceneFinal" aria-label="Penutup">
+  <div class="final-board">
+    <span class="final-spark fs1" aria-hidden="true"><svg viewBox="0 0 100 100"><use href="#s-sparkle"/></svg></span>
+    <span class="final-spark fs2" aria-hidden="true"><svg viewBox="0 0 100 100"><use href="#s-star"/></svg></span>
+    <span class="final-bow" aria-hidden="true"><svg viewBox="0 0 120 80"><use href="#s-bow"/></svg></span>
+    <span class="final-cherry" aria-hidden="true"><svg viewBox="0 0 100 100"><use href="#s-cherry"/></svg></span>
+    <div class="final-strip" aria-hidden="true">
+      <img src="assets/photos/foto5.jpg" alt="" loading="lazy" style="object-position:50% 20%">
+      <img src="assets/photos/foto7.jpg" alt="" loading="lazy" style="object-position:50% 30%">
+      <img src="assets/photos/foto10.jpg" alt="" loading="lazy" style="object-position:50% 35%">
+    </div>
+    <p class="page-kicker">05 — one last thing</p>
+    <h1 class="final-question">Mau terus<br><em>sama aku?</em></h1>
+    <p class="final-note">nggak ada jawaban yang salah, tapi satu yang paling benar.</p>
+    <div class="final-actions">
+      <button class="paper-btn rose" type="button" data-answer="mau">Mau</button>
+      <button class="paper-btn butter" type="button" data-answer="banget">Mau banget</button>
+    </div>
+    <button class="back-tag final-back" type="button" data-back>← balik ke kejutan</button>
+    <div class="final-love" aria-hidden="true">
+      <span>i'd choose you,</span><b>every time.</b>
+      <svg viewBox="0 0 100 100"><use href="#s-heart"/></svg>
+    </div>
+    <p class="final-next">and many more little moments to come.</p>
+  </div>
+</section>
+
+<!-- ============ OVERLAY JAWABAN ============ -->
+<div class="answer-overlay" id="answerOverlay" role="dialog" aria-modal="true" aria-labelledby="answerTitle" hidden>
+  <div class="answer-paper">
+    <span class="answer-bow" aria-hidden="true"><svg viewBox="0 0 120 80"><use href="#s-bow"/></svg></span>
+    <p class="answer-script" id="answerTitle">Aku juga.</p>
+    <p class="answer-body">Terima kasih sudah memilih aku, setiap hari. Selamat ulang tahun, cintaku. <span data-nama>Bila</span>.</p>
+    <button class="paper-btn rose" type="button" id="replay">putar dari awal</button>
+  </div>
+</div>
+
+<!-- ============ UI GLOBAL ============ -->
+<button class="music-float" id="musicFloat" type="button" aria-label="Nyalakan atau matikan musik" aria-pressed="false">
+  <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#i-note"/></svg>
+  <span>musik</span>
+  <i aria-hidden="true"></i>
+</button>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<audio id="bgm" loop preload="auto"></audio>
+<audio id="voice" preload="none"></audio>
+
+<noscript>
+  <style>body.intro .scene-envelope{opacity:1}</style>
+  <p style="position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:300;background:#FFF9F2;color:#592A3C;border:2px solid #592A3C;padding:10px 16px;font-family:Georgia,serif;font-size:14px">Aktifkan JavaScript untuk membuka scrapbook ini.</p>
+</noscript>
+
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/vendor/Draggable.min.js"></script>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Heart QR — untuk Rizki</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 88C31 73 11 56 10 35 9 20 22 10 35 13c7 2 12 7 15 13 3-6 8-11 15-13 13-3 26 7 25 22-1 21-21 38-40 53Z' fill='%23D95D7E'/%3E%3C/svg%3E">
+<style>
+  @font-face{font-family:'Shrikhand';src:url('assets/fonts/shrikhand-400-normal.woff2') format('woff2');font-display:swap}
+  @font-face{font-family:'Gaegu';src:url('assets/fonts/gaegu-400-normal.woff2') format('woff2');font-display:swap}
+  @font-face{font-family:'Newsreader';src:url('assets/fonts/newsreader-400-italic.woff2') format('woff2');font-weight:400;font-style:italic;font-display:swap}
+  :root{
+    --baby:#FFD9E5;--rose:#D95D7E;--blush:#FFDCE7;--butter:#FFE8AE;
+    --peri:#7F93D9;--cream:#FFF9F2;--ink:#592A3C;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;padding:2.2rem 1.1rem 4rem;min-height:100vh;color:var(--ink);
+    font-family:'Gaegu',cursive;font-size:16px;
+    background-color:var(--baby);
+    background-image:
+      repeating-linear-gradient(0deg,transparent 0 30px,rgba(255,249,242,.55) 30px 60px),
+      repeating-linear-gradient(90deg,transparent 0 30px,rgba(255,249,242,.55) 30px 60px);
+  }
+  .wrap{max-width:960px;margin:0 auto}
+  .top{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:1.8rem}
+  .brand{font-size:.62rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--rose);white-space:nowrap}
+  .home{color:var(--ink);background:var(--butter);border:1.6px solid var(--ink);box-shadow:2px 3px 0 var(--ink);padding:.35rem .7rem;text-decoration:none;font-weight:700;font-size:.68rem;transform:rotate(1deg)}
+  h1{margin:0;font-family:'Shrikhand',serif;font-weight:400;font-size:clamp(3rem,10vw,4.6rem);line-height:.95;color:var(--rose);text-shadow:2px 2px 0 var(--cream),6px 7px 0 rgba(89,42,60,.14)}
+  .sub{margin:.45rem 0 0;font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);opacity:.6}
+  .panel{margin-top:1.8rem;padding:1.1rem;border:2px solid var(--ink);background:var(--cream);box-shadow:5px 6px 0 rgba(89,42,60,.18);transform:rotate(-.4deg)}
+  label{display:block;font-size:.58rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--rose);margin-bottom:.45rem}
+  .row{display:flex;gap:.6rem;flex-wrap:wrap}
+  input[type=url]{
+    flex:1 1 260px;min-width:0;padding:.7rem .9rem;border-radius:0;
+    border:1.5px solid var(--ink);background:var(--cream);color:var(--ink);
+    font-family:'Gaegu',cursive;font-size:1rem;
+  }
+  input[type=url]:focus{outline:2px dashed var(--rose);outline-offset:3px}
+  button{
+    font:inherit;cursor:pointer;border:1.6px solid var(--ink);
+    padding:.55rem 1rem;background:var(--butter);color:var(--ink);
+    font-weight:700;font-size:.68rem;letter-spacing:.06em;
+    box-shadow:2px 3px 0 var(--ink);transform:rotate(-1deg);
+    transition:transform .15s,box-shadow .15s;
+  }
+  button:hover{transform:rotate(0) translateY(-2px);box-shadow:3px 5px 0 var(--ink)}
+  .hint{margin:.6rem 0 0;font-family:'Newsreader',Georgia,serif;font-style:italic;font-size:.8rem;color:var(--ink);opacity:.6}
+  .grid{display:grid;grid-template-columns:1fr;gap:1.1rem;margin-top:1.6rem}
+  @media(min-width:760px){.grid{grid-template-columns:1fr 1fr}}
+  .qr-card{position:relative;padding:1rem;border:1.6px solid var(--ink);background:var(--cream);box-shadow:4px 5px 0 rgba(89,42,60,.18);text-align:center;transform:rotate(var(--r))}
+  .qr-card:nth-child(1){--r:-.5deg}.qr-card:nth-child(2){--r:.5deg}
+  .qr-card h2{margin:.2rem 0 .1rem;font-family:'Shrikhand',serif;font-weight:400;font-size:1.15rem;color:var(--ink)}
+  .qr-card p{margin:.1rem 0 .7rem;font-size:.66rem;color:var(--rose)}
+  .qr-card::before{content:"";position:absolute;top:-9px;left:38%;width:52px;height:16px;background:var(--blush);opacity:.85;transform:rotate(-3deg);clip-path:polygon(0 6%,100% 0,97% 94%,1% 100%)}
+  canvas{display:block;width:100%;height:auto;border:1.5px solid var(--ink);background:var(--cream)}
+  .dl{width:100%;margin-top:.7rem;background:var(--rose);color:var(--cream)}
+  .notes{margin-top:1.8rem;padding:1.1rem 1.1rem 1.2rem;border:1.6px dashed var(--rose);background:var(--butter);transform:rotate(.3deg)}
+  .notes h3{margin:0 0 .4rem;font-family:'Shrikhand',serif;font-weight:400;font-size:1.2rem;color:var(--rose)}
+  .notes ul{margin:0;padding-left:1rem;font-size:.78rem;line-height:1.5;color:var(--ink)}
+  .notes li{margin:.25rem 0}
+  .notes b{color:var(--rose)}
+  .toast{position:fixed;left:50%;bottom:20px;transform:translate(-50%,12px);opacity:0;pointer-events:none;background:var(--ink);border:2px solid var(--cream);color:var(--cream);padding:.6rem 1rem;font-size:.75rem;transition:.25s;z-index:20;max-width:88vw;text-align:center}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <span class="brand">private · untuk Rizki</span>
+    <a class="home" href="index.html">buka undangan →</a>
+  </div>
+
+  <h1>Heart QR</h1>
+  <p class="sub">QR bentuk hati · tempel di kartu atau kirim</p>
+
+  <div class="panel">
+    <label for="url">Alamat website / link apa pun</label>
+    <div class="row">
+      <input id="url" type="url" inputmode="url" autocomplete="off" spellcheck="false"
+             placeholder="https://bila-birthday.netlify.app" value="https://bila-birthday.netlify.app">
+      <button id="generate" type="button">buat QR baru</button>
+    </div>
+    <p class="hint">Gunakan link publik. QR diperbarui otomatis saat mengetik.</p>
+  </div>
+
+  <div class="grid">
+    <div class="qr-card">
+      <h2>rose di cream</h2>
+      <p>paling mudah discan · untuk dicetak</p>
+      <canvas id="qrLight" width="2000" height="2000" aria-label="QR bentuk hati, rose di cream"></canvas>
+      <button class="dl" type="button" data-dl="light">unduh PNG · 2000 px</button>
+    </div>
+    <div class="qr-card">
+      <h2>baby pink di plum</h2>
+      <p>versi malam · untuk layar</p>
+      <canvas id="qrDark" width="2000" height="2000" aria-label="QR bentuk hati, baby pink di plum"></canvas>
+      <button class="dl" type="button" data-dl="dark">unduh PNG · 2000 px</button>
+    </div>
+  </div>
+
+  <div class="notes">
+    <h3>catatan kecil</h3>
+    <ul>
+      <li>QR asli diputar <b>45°</b> (wajik), lalu ditambah <b>dua setengah lingkaran</b> berisi modul dekoratif sebagai cuping hati.</li>
+      <li>Dekorasi tidak menutupi data maupun tiga kotak penanda QR, dan diberi jarak dari area data.</li>
+      <li>Error correction level <b>H (30%)</b>.</li>
+      <li>Selalu coba scan hasil PNG dengan kamera HP sebelum dicetak. Kalau ragu, pilih versi rose di cream.</li>
+      <li>Halaman ini tidak diindeks dan tidak ditautkan dari halaman utama.</li>
+    </ul>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/vendor/qrcode.js"></script>
+<script src="qr.js"></script>
+</body>
+</html>
