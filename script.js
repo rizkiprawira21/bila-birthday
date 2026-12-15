@@ -174,9 +174,17 @@
   function switchScene(id) {
     var next = document.getElementById(id);
     if (!next) return;
+    if (currentScene === 'scenePlaylist' && id !== 'scenePlaylist' && specialVideo && !specialVideo.paused) {
+      specialVideo.pause();
+      try { specialVideo.currentTime = 0; } catch (err) {}
+    }
+    if (answerOverlay && !answerOverlay.hidden) answerOverlay.hidden = true;
     $$('.scene').forEach(function (s) { s.classList.remove('active'); });
     next.classList.add('active');
     currentScene = id;
+    if (id === 'sceneMenu' && window.history && history.replaceState) {
+      history.replaceState({ scene: 'sceneMenu' }, '', location.pathname + location.search);
+    }
     window.scrollTo(0, 0);
     clearFx();
     body.classList.toggle('on-pages', id !== 'sceneEnvelope');
@@ -187,24 +195,58 @@
     if (id === 'sceneForYou') { initVoice(); }
   }
 
-  function go(id) {
-    if (navigating || id === currentScene) return;
-    if (!hasGsap || reduce) { switchScene(id); return; }
-    var next = document.getElementById(id);
-    if (!next) { switchScene(id); return; }
+  function isSubScene(id) {
+    return id === 'sceneJourney' || id === 'sceneMoment' || id === 'scenePlaylist' || id === 'sceneForYou' || id === 'sceneFinal';
+  }
+  var pendingPopScene = null;
+
+  function showScene(id) {
+    if (!document.getElementById(id)) id = 'sceneMenu';
+    if (!hasGsap || reduce) {
+      switchScene(id);
+      if (pendingPopScene) {
+        var p = pendingPopScene;
+        pendingPopScene = null;
+        showScene(p);
+      }
+      return;
+    }
     navigating = true;
     body.classList.add('locked');
     switchScene(id);
+    var next = document.getElementById(id);
     var content = next.querySelector('.page-board, .cake-board, .menu-board, .board, .final-board') || next;
     gsap.fromTo(content, { autoAlpha: 0, y: 14 }, {
       autoAlpha: 1, y: 0, duration: 0.3, ease: 'power2.out',
       onComplete: function () {
         navigating = false;
         body.classList.remove('locked');
+        if (pendingPopScene) {
+          var p = pendingPopScene;
+          pendingPopScene = null;
+          showScene(p);
+        }
       }
     });
   }
 
+  function go(id) {
+    if (navigating || id === currentScene) return;
+    if (id === 'sceneMenu' && isSubScene(currentScene) && window.history && history.state && history.state.scene === currentScene) {
+      history.back();
+      return;
+    }
+    if (isSubScene(id) && window.history && history.pushState) {
+      history.pushState({ scene: id }, '', location.pathname + location.search);
+    }
+    showScene(id);
+  }
+
+  window.addEventListener('popstate', function (e) {
+    var id = (e.state && e.state.scene) || 'sceneMenu';
+    if (navigating) { pendingPopScene = id; return; }
+    showScene(id);
+  });
 
   $$('[data-back]').forEach(function (btn) {
     btn.addEventListener('click', function () { go('sceneMenu'); });
@@ -1088,6 +1130,7 @@
   /* ---------------------------------------------------------
      MOUNT
      --------------------------------------------------------- */
+  if (window.history && history.replaceState) history.replaceState({ scene: currentScene }, '', location.pathname + location.search);
   buildCandles();
   setCakeInitial();
   setTimeout(buildBloom, 800);

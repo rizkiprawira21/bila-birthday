@@ -1,6 +1,6 @@
 /* Service worker kecil: halaman tetap bisa dibuka setelah kunjungan pertama.
    Strategi network-first supaya perubahan file langsung terlihat saat online. */
-var CACHE = 'bila-scrapbook-v8';
+var CACHE = 'bila-scrapbook-v9';
 var CORE = [
   './',
   './index.html',
